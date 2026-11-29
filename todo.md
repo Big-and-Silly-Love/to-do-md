@@ -35,7 +35,6 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 
 
 ## 最近事宜 
-- 哥哥去剪头发 12:30 | due 28/11 | medium |
 - Tintern Xmas Concert | due 02/12 | medium |
 - Journey X Photo Session | due 05/12 | medium |
 - Dental Appointment| due 10/12 | medium | notes：堵牙
@@ -82,19 +81,9 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 # 杂记
 
 ## 采买清单
-- IKEA
-    - 打折券30/11截止
-    - 整理箱 x8
-    - 整理箱盖子 x3
-    - 鞋架 x3
-    - 小朋友衣架 x2
-    - Shoe mat x4
 
 ## Groceries
 - Weekly shop | note: Check with Grandma first 
- 
-## Pick ups
-- Shoes and Sox
 
 ## 家里需要卖卖的东西
 - 金饰
