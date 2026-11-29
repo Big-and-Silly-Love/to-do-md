@@ -31,7 +31,7 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - follow up goodlife
   - 发upwork
   - 发两个medical cert
-  - 
+  - 告诉巴酱哥哥teamkids的天
 
 
 ## 最近事宜 
