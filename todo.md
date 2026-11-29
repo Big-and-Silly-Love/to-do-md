@@ -29,14 +29,10 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - 取Rebel
   - 拍照
   - follow up goodlife
+  - 发upwork
+  - 发两个medical cert
   - 
-  
-- 去IKEA
-    - 整理箱
-    - 整理箱盖子
-    - 小朋友衣架
-    - 鞋架下面的垫子tray
-    - 鞋架
+
 
 ## 最近事宜 
 - 哥哥去剪头发 12:30 | due 28/11 | medium |
