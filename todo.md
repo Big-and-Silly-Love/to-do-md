@@ -30,6 +30,7 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - 买cheese
   - 拍照
   - follow up goodlife
+  - follow up dataannotation
   - 发upwork
   - 发medical cert 2026.11.19 Dentist Missing
   - 告诉巴酱哥哥teamkids的天
