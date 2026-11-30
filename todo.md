@@ -31,7 +31,7 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - 拍照
   - follow up goodlife
   - 发upwork
-  - 发两个medical cert
+  - 发medical cert 2026.11.19 Dentist Missing
   - 告诉巴酱哥哥teamkids的天
 
 
@@ -54,12 +54,14 @@ Ticks stay as long as the List, Section and Task wording stays the same.
     - 浴室
     - 妹妹要卖的衣服
     - 我要卖的首饰和衣服
-- 鞋架
+- 鞋架 ｜ due 4/12 ｜ medium
     - 门口新放两个柜子，把哥哥妹妹鞋子收拾好
     - 不需要的鞋盒子丢掉
     - 卧室里不穿的鞋子卖掉
       
--  书房| medium ｜steps: x3 | note: Three times this week
+-  书房 | due 30/11 | high
+    - 把沙发收出来，可以让准准睡觉
+    - 收拾出来写字台，打印机处理
 
 
 # Work
