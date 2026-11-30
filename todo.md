@@ -27,8 +27,8 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 - 要做的事
   - 换筒子
   - 取Rebel
+  - 取Chemist Warehouse
   - 买cheese
-  - 买妹妹的D3
   - 拍照
   - follow up goodlife
   - follow up dataannotation
