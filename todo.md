@@ -35,6 +35,7 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - 发upwork
   - 发medical cert 2026.11.19 Dentist Missing
   - 告诉巴酱哥哥teamkids的天
+  - 卖显卡和电源
 
 
 ## 最近事宜 
