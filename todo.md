@@ -27,15 +27,43 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 - 要做的事
   - 换筒子
   - 取Rebel
-  - 取Chemist Warehouse
-  - 买cheese
-  - 拍照
-  - follow up goodlife
-  - follow up dataannotation
+  - 买cheese，包店
   - 发upwork
   - 发medical cert 2026.11.19 Dentist Missing
   - 告诉巴酱哥哥teamkids的天
   - 卖显卡和电源
+
+- 户外拍照
+    - Public information and alert
+    - Automotive (Eastland)
+    - Hospitality (Eastland)
+    - Celebrity and Public Figure Posters
+    - Celebrity and Public Figure Posters
+    - Celebrity and Public Figure Posters
+    - Celebrity and Public Figure Posters
+    - Celebrity and Public Figure Posters
+    - Celebrity and Public Figure Posters
+    - Insects
+    - Insects
+    - Insects
+    - Post Office Mail Box
+    - Post Parcel Locker
+    - Post vending machine
+    - Advertisements
+    - Clocks and Time
+    - Clocks and Time
+    - Clocks and Time
+    - Clocks and Time
+    - Clocks and Time
+    - Baby Item
+    - Baby Item
+    - Baby Item
+    - Party Supplies
+    - Party Supplies
+    - Party Supplies
+    - Binding and Filing
+    - Binding and Filing
+    - Binding and Filing
 
 
 ## 最近事宜 
