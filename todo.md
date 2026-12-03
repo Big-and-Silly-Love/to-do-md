@@ -26,7 +26,8 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 ## 今天
 - 要做的事
   - 换筒子
-  - 告诉巴酱哥哥teamkids的天
+  - 去Westfield取袜子
+  - 买菜
   - 卖瓶子
 
 ## 最近事宜 
