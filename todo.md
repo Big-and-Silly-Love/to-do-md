@@ -26,23 +26,19 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 ## 今天
 - 要做的事
   - 换筒子
-  - 发upwork
-  - 发medical cert 2026.11.19 Dentist Missing
   - 告诉巴酱哥哥teamkids的天
-  - 卖显卡和电源
+  - 卖瓶子
 
 ## 最近事宜 
-- Tintern Xmas Concert | due 02/12 | medium |
+
 - Journey X Photo Session | due 05/12 | medium |
 - Dental Appointment| due 10/12 | medium | notes：堵牙
 - Mini Service | due 11/12 | medium |
 - Cabrini Xmas Dinner 17:00 | due 17/12 | medium |
 - Movie Night - Avengers Doomsday 22:00 | due 17/12 | medium |
 - Ronny Hates Hasan 20：00 | due 19/12 | medium |
-- 找其他的freelancing工作
 - 和ChatGPT讨论收拾计划
 - 自己牵裤脚
-- 卖瓶子
 
 ## Around the house
 - 卧室| medium
@@ -89,3 +85,4 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 - 鞋子
 - 衣服
 - 妹妹衣服
+- 显卡和电源
