@@ -26,13 +26,8 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 ## 今天
 - 要做的事
   - 换筒子
-  - 卖瓶子
-  - 游泳
-  - 拍照
 
 ## 最近事宜 
-
-- Journey X Photo Session | due 05/12 | medium |
 - Dental Appointment| due 10/12 | medium | notes：堵牙
 - Mini Service | due 11/12 | medium |
 - Cabrini Xmas Dinner 17:00 | due 17/12 | medium |
