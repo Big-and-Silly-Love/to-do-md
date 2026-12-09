@@ -25,7 +25,13 @@ Ticks stay as long as the List, Section and Task wording stays the same.
 
 ## 今天
 - 要做的事
-  - 换筒子
+  - 买牛奶
+  - 打印表格，扫描
+  - 送Georgia礼物
+  - 收拾妹妹衣服
+  - 剪脚趾甲
+  - 工作上做reconciliation
+  - Annotation做两个training
 
 ## 最近事宜 
 - Dental Appointment| due 10/12 | medium | notes：堵牙
