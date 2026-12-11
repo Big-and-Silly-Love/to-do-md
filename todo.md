@@ -29,6 +29,7 @@ Ticks stay as long as the List, Section and Task wording stays the same.
   - 工作上做reconciliation
   - Eastland - Priceline拿擦屁屁湿巾
   - Eastland - Daiso买包装袋子
+  - Eastland - Uniqlo取包裹
 
 ## 最近事宜 
 - Dental Appointment| due 10/12 | medium | notes：堵牙
